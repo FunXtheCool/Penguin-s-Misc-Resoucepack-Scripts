@@ -1,0 +1,237 @@
+[
+  {
+    "Name": "andesite",
+    "colormap": [
+      "#787878",
+      "#706E6C",
+      "#696765",
+      "#615F5E"
+    ]
+  },
+  {
+    "Name": "blackstone",
+    "colormap": [
+      "#413B41",
+      "#332F36",
+      "#27242B",
+      "#1B1823",
+      "#131219"
+    ]
+  },
+  {
+    "Name": "bricks",
+    "colormap": [
+      "#82513C",
+      "#7A4A38",
+      "#6B3D31",
+      "#63372E"
+    ]
+  },
+  {
+    "Name": "calcite",
+    "colormap": [
+      "#EAEBE8",
+      "#DFE0DA",
+      "#D1D1CB",
+      "#BFBFBD",
+      "#B3B2B1"
+    ]
+  },
+  {
+    "Name": "deepslate",
+    "colormap": [
+      "#595857",
+      "#4F4D4A",
+      "#474442",
+      "#403A39",
+      "#363131"
+    ]
+  },
+  {
+    "Name": "diorite",
+    "colormap": [
+      "#D1D1CB",
+      "#BFBFBD",
+      "#B3B2B1",
+      "#A6A3A2"
+    ]
+  },
+  {
+    "Name": "dripstone_block",
+    "colormap": [
+      "#918577",
+      "#8A7A6D",
+      "#7D6C5F",
+      "#735E55"
+    ]
+  },
+  {
+    "Name": "granite",
+    "colormap": [
+      "#8C6A5B",
+      "#805D4F",
+      "#735045",
+      "#69453B",
+      "#613C32"
+    ]
+  },
+  {
+    "Name": "quartz_block_side",
+    "colormap": [
+      "#F7F5F2",
+      "#F0ECE8",
+      "#EAE1DD",
+      "#E3D8D5"
+    ]
+  },
+  {
+    "Name": "red_sandstone",
+    "colormap": [
+      "#BD9B77",
+      "#B88E6A",
+      "#B88C6A",
+      "#B0815F",
+      "#A37253",
+      "#945E46"
+    ]
+  },
+  {
+    "Name": "sandstone",
+    "colormap": [
+      "#D4CDB4",
+      "#CCC3A7",
+      "#C4B99B",
+      "#BAAC8F",
+      "#B09E86"
+    ]
+  },
+  {
+    "Name": "stone",
+    "colormap": [
+      "#706E6C",
+      "#696765",
+      "#615F5E",
+      "#595756"
+    ]
+  },
+  {
+    "Name": "acacia",
+    "colormap": [
+      "#5C402B",
+      "#573926",
+      "#4F3220",
+      "#45291B",
+      "#361C13"
+    ]
+  },
+  {
+    "Name": "birch",
+    "colormap": [
+      "#AD9D79",
+      "#A39271",
+      "#978465",
+      "#8C785E",
+      "#826D55"
+    ]
+  },
+  {
+    "Name": "cherry",
+    "colormap": [
+      "#AB927E",
+      "#A18474",
+      "#997A6B",
+      "#8F6D61",
+      "#855F56"
+    ]
+  },
+  {
+    "Name": "crimson",
+    "colormap": [
+      "#52292E",
+      "#4C2128",
+      "#421B24",
+      "#3B151D",
+      "#300F18"
+    ]
+  },
+  {
+    "Name": "dark_oak",
+    "colormap": [
+      "#402F26",
+      "#382821",
+      "#30221A",
+      "#261B14",
+      "#1F130F"
+    ]
+  },
+  {
+    "Name": "jungle",
+    "colormap": [
+      "#705448",
+      "#66493E",
+      "#5E3F36",
+      "#52332D",
+      "#472925"
+    ]
+  },
+  {
+    "Name": "mangrove",
+    "colormap": [
+      "#6E483C",
+      "#663C35",
+      "#5C302C",
+      "#522626",
+      "#451E20"
+    ]
+  },
+  {
+    "Name": "oak",
+    "colormap": [
+      "#85735E",
+      "#7D6955",
+      "#6E5845",
+      "#614A3A",
+      "#4F382C"
+    ]
+  },
+  {
+    "Name": "pale_oak",
+    "colormap": [
+      "#CCC6B6",
+      "#BFB7A8",
+      "#A69C8F",
+      "#94897E",
+      "#80736A"
+    ]
+  },
+  {
+    "Name": "poplar",
+    "colormap": [
+      "#A1998F",
+      "#948D82",
+      "#858072",
+      "#737062",
+      "#666556"
+    ]
+  },
+  {
+    "Name": "spruce",
+    "colormap": [
+      "#5C4C3E",
+      "#524236",
+      "#4A392D",
+      "#3B2B23",
+      "#2E1F19"
+    ]
+  },
+  {
+    "Name": "warped",
+    "colormap": [
+      "#2B4D4F",
+      "#264447",
+      "#203B3F",
+      "#1B3237",
+      "#172930"
+    ]
+  }
+]

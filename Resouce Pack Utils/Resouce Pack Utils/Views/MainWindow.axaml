@@ -1,0 +1,101 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:collections="using:Avalonia.Collections"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Resouce_Pack_Utils.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:generic="using:System.Collections.Generic"
+        xmlns:javascript="using:System.Runtime.InteropServices.JavaScript"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:skiasharp="using:SkiaSharp"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Resouce_Pack_Utils.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Penguin's Resource Pack Utilities">
+    <Design.DataContext>            
+            <!-- This only sets the DataContext for the previewer in an IDE,
+                 to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+            <vm:MainViewModel />
+    </Design.DataContext>
+    <Panel><SplitView IsPaneOpen="true" DisplayMode="Inline" OpenPaneLength="25">
+
+            <SplitView.Pane>
+                <Border Background="#390023" CornerRadius="3 0 0 3">
+                <Panel>
+                    <StackPanel Spacing="2">
+                        <Button BorderThickness="0" MinHeight="25" MinWidth="25" Background="#390023" ToolTip.Tip="Files" ToolTip.Placement="Right">
+                            <Image Margin="-2.5" Source="X:\Git\Penguin-s-Misc-Resoucepack-Scripts\Resouce Pack Utils\Resouce Pack Utils\Assets\Icons\LeftSideBar\paintbrush-pencil.png"/>                
+                        </Button>
+                        <Button BorderThickness="0" MinHeight="25" MinWidth="25" Background="#390023" ToolTip.Tip="Search" ToolTip.Placement="Right">
+                            <Image Margin="-2.5" Source="X:\Git\Penguin-s-Misc-Resoucepack-Scripts\Resouce Pack Utils\Resouce Pack Utils\Assets\Icons\LeftSideBar\magnifying-glass.png"/>
+                        </Button>
+                        <Button BorderThickness="0" MinHeight="25" MinWidth="25" Background="#390023" ToolTip.Tip="Source Control" ToolTip.Placement="Right">
+                            <Image Margin="-2.5" Source="X:\Git\Penguin-s-Misc-Resoucepack-Scripts\Resouce Pack Utils\Resouce Pack Utils\Assets\Icons\LeftSideBar\code-branch.png"/>
+                        </Button>
+                        <Button BorderThickness="0" MinHeight="25" MinWidth="25" Background="#390023" ToolTip.Tip="Tools" ToolTip.Placement="Right">
+                            <Image Margin="-2.5" Source=""/>
+                        </Button>
+                    </StackPanel>
+                    
+                    <Button VerticalAlignment="Bottom" BorderThickness="0" MinHeight="25" MinWidth="25" Background="#390023" ToolTip.Tip="Settings" ToolTip.Placement="Right">
+                        <Image Margin="-2.5" Source="X:\Git\Penguin-s-Misc-Resoucepack-Scripts\Resouce Pack Utils\Resouce Pack Utils\Assets\Icons\LeftSideBar\settings.png"/>
+                    </Button>
+                </Panel>
+                </Border>
+            </SplitView.Pane>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150" MaxWidth="400" />
+                    <ColumnDefinition Width="4"/>
+                    <ColumnDefinition Width="*" MinWidth="100" />
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Background="#130d1c" CornerRadius="0 3 3 0">
+                    <StackPanel Margin="5" Name="DirectoryExplorer">
+                        <DockPanel Margin="0 0 0 5">
+                            <TextBlock FontSize="12" Text="Explorer:"/>
+                            <Button HorizontalAlignment="Right" Background="#130d1c" BorderThickness="0" Height="12">
+                                <Image Source="X:\Git\Penguin-s-Misc-Resoucepack-Scripts\Resouce Pack Utils\Resouce Pack Utils\Assets\Icons\Genneral\menu-dots.png"/>
+                            </Button>
+                        </DockPanel>
+                        <TextBlock Margin="0 5" FontSize="8" Text="Open Editors:"/>
+
+                        <SplitView PanePlacement="Top" IsPaneOpen="True" DisplayMode="Inline" Height="8">
+                            <SplitView.Pane>
+                                <TextBlock FontSize="8" Text="No Folder Open" Name="FolderName"/>
+                            </SplitView.Pane>
+                            <StackPanel>
+                                <Button HorizontalAlignment="Center" FontSize="8" Background="#390023" Content="Open Folder" Click="BrowseFolder"/>
+                            </StackPanel>                            
+                        </SplitView>
+
+
+                        
+                        <SplitView IsPaneOpen="True" DisplayMode="Inline" Height="8">
+                            <SplitView.Pane>
+                                <TextBlock FontSize="8" Text="Time Line/History"/>
+                            </SplitView.Pane>
+                            <StackPanel>
+                                <MenuItem FontSize="8" Header="The past"/>
+                                <MenuItem FontSize="8" Header="The more distant past"/>
+                                <!--This is a timeline/hystory of edits for CTRL+Z -->
+                            </StackPanel>
+                        </SplitView>
+                    </StackPanel>
+                </Border>
+
+                <GridSplitter Grid.Column="1" ResizeDirection="Columns"/>
+                
+                <Border Grid.Column="2" Background="#390023" CornerRadius="3" Name="MainContent">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <MenuItem Header="Show All Commands"/>
+                        <MenuItem Header="Open Recent"/>
+                        <MenuItem Header="Open File" Click="BrowseFiles"/>
+                        <MenuItem Header="Open Folder" Click="BrowseFolder"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+    </SplitView></Panel>
+</Window>

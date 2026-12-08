@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Resouce Pack Utils/Resouce Pack Utils/bin/Debug/net10.0
+/Resouce Pack Utils/.vs
+/Resouce Pack Utils/Resouce Pack Utils/obj
+/Resouce Pack Utils/Resouce Pack Utils/Assets/uicons-regular-rounded
